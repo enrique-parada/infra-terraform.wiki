@@ -6,11 +6,10 @@ Esta página describe la arquitectura de la infraestructura definida en `infra-t
 
 ---
 
----
 
 ## 🧩 Contexto en la arquitectura
 
-A alto nivel, se tiene el siguiente flujo
+Se tiene el siguiente flujo
 
 ```mermaid
 graph LR
